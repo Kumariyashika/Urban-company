@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Company Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">UrbanCompany</div>
+
+  <div class="location">
+    📍 Mithapur
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <button onclick="openModal()">Login</button>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Home services, on demand</h1>
+  <p>Book trusted professionals near you</p>
+
+  <div class="search">
+    <input type="text" placeholder="Search for services...">
+    <button onclick="searchService()">Search</button>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="categories">
+  <h2>What are you looking for?</h2>
+
+  <div class="category-grid">
+
+    <div class="cat">
+      <img src="https://via.placeholder.com/100">
+      <p>Salon</p>
+    </div>
+
+    <div class="cat">
+      <img src="https://via.placeholder.com/100">
+      <p>Cleaning</p>
+    </div>
+
+    <div class="cat">
+      <img src="https://via.placeholder.com/100">
+      <p>AC Repair</p>
+    </div>
+
+    <div class="cat">
+      <img src="https://via.placeholder.com/100">
+      <p>Electrician</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services">
+  <h2>Popular Services</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>Salon at Home</h3>
+      <p>₹499</p>
+      <button>Book</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>Full Cleaning</h3>
+      <p>₹999</p>
+      <button>Book</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>AC Service</h3>
+      <p>₹599</p>
+      <button>Book</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Login Modal -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <span onclick="closeModal()">✖</span>
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
